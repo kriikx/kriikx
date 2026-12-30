@@ -1,4 +1,4 @@
-# Krish Kumar
+# Kumar Krish
 
 **Computer Science student · AI, Machine Learning & Full-Stack Development**
 
