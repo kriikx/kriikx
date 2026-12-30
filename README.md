@@ -28,11 +28,11 @@ I’m continuously learning, with a focus on problem-solving, data structures an
 
 ## Featured Projects
 
-| Project | Description | Technologies | Repository |
+| Project | Description | Technologies | Links |
 | :--- | :--- | :--- | :--- |
-| **MyTodo** | A to-do web app with input validation and safe form redirects. | Python, Flask, HTML | [View code](REPO_URL_MYTODO) |
-| **Amazon India Homepage Clone** | A front-end practice build with a navbar, hero carousel and product cards. | HTML, CSS, JavaScript | [View code](REPO_URL_AMAZON_CLONE) |
-| **Cybercrime Awareness Brochure** | A print-ready A4 trifold covering phishing, ransomware and cyberbullying. | HTML, CSS Grid | [View code](REPO_URL_BROCHURE) |
+| **DEMS** | Admin dashboard for a diamond business, covering employees, attendance, payroll and production. | HTML, CSS, JavaScript | [Live demo](https://kriikx.github.io/Dems/) · [Code](https://github.com/kriikx/Dems) |
+| **MyTodo** | Task manager for adding, editing and deleting to-dos, with dark mode. | Python, Flask, SQLite, Bootstrap | [Code](https://github.com/kriikx/flask.demo) |
+| **BMI Calculator** | Responsive calculator with metric and imperial units, plus BMR and TDEE estimates. | HTML, CSS, JavaScript, Docker, Nginx | [Live demo](https://bmi-calculator-j1g6.onrender.com/) · [Code](https://github.com/kriikx/bmi-calculator) |
 
 ## GitHub Statistics
 
