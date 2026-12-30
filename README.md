@@ -44,15 +44,9 @@ I’m continuously learning, with a focus on problem-solving, data structures an
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=kriikx&theme=github_dark" width="400" alt="Languages across Krish Kumar's repositories" />
 </p>
 
-## Currently Learning
-
-- Data structures and algorithms in Java
-- Data analysis with SQL and Pandas
-- Machine learning fundamentals
-
 ## Connect With Me
 
-[![GitHub](https://img.shields.io/badge/GitHub-161B22?style=flat-square)](https://github.com/kriikx)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-161B22?style=flat-square)](YOUR_LINKEDIN_URL)
-[![LeetCode](https://img.shields.io/badge/LeetCode-161B22?style=flat-square)](YOUR_LEETCODE_URL)
-[![Email](https://img.shields.io/badge/Email-161B22?style=flat-square)](mailto:YOUR_EMAIL)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-161B22?style=flat-square)](https://www.linkedin.com/in/kriikx/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-161B22?style=flat-square)](https://leetcode.com/u/kriikx/)
+[![Email](https://img.shields.io/badge/Email-161B22?style=flat-square)](mailto:krishkumar15062006@gmail.com)
