@@ -1,145 +1,180 @@
+ <div align="center">
 
-<div align="left">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:30363D&height=180&section=header&text=KRISH%20KUMAR&fontSize=42&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=Building%20%7C%20Learning%20%7C%20Engineering&descSize=15&descAlignY=60" width="100%" />
 
-# Krish Kumar
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=19&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Computer+Science+Student;AI+%26+Machine+Learning+Enthusiast;Full-Stack+Developer;Turning+Ideas+Into+Software" alt="Animated typing introduction" />
 
-**Computer Science Student | AI & Machine Learning | Full-Stack Development**
+<br/>
 
-Building practical solutions through software engineering, intelligent systems, and continuous learning.
+<a href="https://github.com/kriikx">
+<img src="https://img.shields.io/badge/GitHub-kriikx-181717?style=for-the-badge&logo=github" alt="GitHub profile"/>
+</a>
 
-[![GitHub](https://img.shields.io/badge/GitHub-kriikx-181717?style=flat-square&logo=github)](https://github.com/kriikx)
+<img src="https://komarev.com/ghpvc/?username=kriikx&style=for-the-badge&color=58A6FF&label=PROFILE+VIEWS" alt="Profile views"/>
 
 </div>
 
 ---
 
-## About Me
+## 👨‍💻 About Me
 
-I'm Krish Kumar, a Computer Science student interested in software development, artificial intelligence, and machine learning.
+<img align="right" width="125" src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" alt="Developer coding animation"/>
 
-- Interested in building practical and scalable software solutions.
-- Exploring full-stack development and intelligent applications.
-- Continuously improving my problem-solving and programming skills.
-- Interested in exploring new technologies and contributing to meaningful projects.
+I'm **Krish Kumar**, a Computer Science student passionate about software engineering, artificial intelligence, and modern web technologies.
 
----
+- Interested in building practical software solutions.
+- Exploring AI, Machine Learning and Full-Stack Development.
+- Improving problem-solving and DSA skills.
+- Always learning and experimenting with new technologies.
 
-## Technical Skills
+<br clear="right"/>
 
-**Programming Languages**
+<details>
+<summary><b>More about me</b></summary>
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+- 🎓 Computer Science Student
+- 🌍 Based in India
+- 💻 Interested in software development and intelligent applications
+- 🔍 Focused on continuous learning and technical growth
 
-**Frontend Development**
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-
-**Backend Development**
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
-
-**AI / Machine Learning & Data Science**
-
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=plotly&logoColor=white)
-![Seaborn](https://img.shields.io/badge/Seaborn-2E5C99?style=flat-square&logo=python&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-
-**Databases**
-
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-
-**Developer Tools**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![Cursor](https://img.shields.io/badge/Cursor-000000?style=flat-square&logo=cursor&logoColor=white)
-
-**DevOps, Platforms & Operating Systems**
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black)
-![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white)
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white)
+</details>
 
 ---
 
-## Featured Projects
+## ⚙️ Tech Stack
 
-A selection of projects demonstrating my development skills and technical interests.
+### Languages
 
-> Replace the placeholders below with your actual project information and repository links.
+<p>
+<a href="https://www.python.org/"><img src="https://skillicons.dev/icons?i=python" height="42" alt="Python"/></a>
+<a href="https://www.java.com/"><img src="https://skillicons.dev/icons?i=java" height="42" alt="Java"/></a>
+<a href="https://isocpp.org/"><img src="https://skillicons.dev/icons?i=c,cpp" height="42" alt="C and C++"/></a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://skillicons.dev/icons?i=javascript" height="42" alt="JavaScript"/></a>
+</p>
 
-### Project Name 01
-Briefly describe the problem your project solves and its key functionality.
+### Frontend Development
 
-**Technologies:** `Technology 1` · `Technology 2` · `Technology 3`
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,bootstrap,react" height="42" alt="HTML, CSS, Bootstrap and React"/>
+</p>
 
-[Source Code](YOUR_REPOSITORY_LINK)
+### Backend Development
 
-### Project Name 02
-Briefly describe the project, its purpose, and the functionality you implemented.
+<p>
+<img src="https://skillicons.dev/icons?i=nodejs,express,flask,django" height="42" alt="Node.js, Express, Flask and Django"/>
+</p>
 
-**Technologies:** `Technology 1` · `Technology 2` · `Technology 3`
+### AI / Machine Learning
 
-[Source Code](YOUR_REPOSITORY_LINK)
+<p>
+<img src="https://skillicons.dev/icons?i=python,tensorflow,sklearn" height="42" alt="Python, TensorFlow and Scikit-learn"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas"/>
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=python&logoColor=white" alt="Matplotlib"/>
+<img src="https://img.shields.io/badge/Seaborn-2E5C99?style=flat-square&logo=python&logoColor=white" alt="Seaborn"/>
+</p>
 
-### Project Name 03
-Briefly describe another project, highlighting its technical implementation.
+### Databases
 
-**Technologies:** `Technology 1` · `Technology 2` · `Technology 3`
+<p>
+<img src="https://skillicons.dev/icons?i=mysql,mongodb" height="42" alt="MySQL and MongoDB"/>
+</p>
 
-[Source Code](YOUR_REPOSITORY_LINK)
+### Tools & Platforms
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,docker,postman,vercel,linux,ubuntu" height="42" alt="Git, GitHub, Docker, Postman, Vercel and Linux"/>
+<img src="https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black" alt="Render"/>
+<img src="https://img.shields.io/badge/Cursor-000000?style=flat-square&logo=cursor&logoColor=white" alt="Cursor"/>
+<img src="https://img.shields.io/badge/Kali_Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white" alt="Kali Linux"/>
+</p>
+
+<details>
+<summary><b>View complete technology categories</b></summary>
+
+| Category | Technologies |
+|---|---|
+| Languages | Python, Java, C, C++, JavaScript |
+| Frontend | HTML, CSS, Bootstrap, React |
+| Backend | Node.js, Express, Flask, Django |
+| AI / ML | NumPy, Pandas, Matplotlib, Seaborn, Scikit-learn |
+| Databases | MySQL, MongoDB |
+| Tools | Git, GitHub, Postman, Cursor |
+| DevOps / Platforms | Docker, Vercel, Render |
+| Operating Systems | Kali Linux, Ubuntu |
+
+</details>
 
 ---
 
-## Currently Exploring
+## 🚀 Featured Projects
 
-- Full-Stack Web Development
-- REST API Development
+<div align="center">
+
+<a href="YOUR_PROJECT_1_URL">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=kriikx&repo=YOUR_REPO_1&theme=github_dark&hide_border=true" alt="Featured project one"/>
+</a>
+
+<a href="YOUR_PROJECT_2_URL">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=kriikx&repo=YOUR_REPO_2&theme=github_dark&hide_border=true" alt="Featured project two"/>
+</a>
+
+</div>
+
+> Replace repository names and URLs with your actual public repositories.
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=kriikx&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" alt="GitHub statistics"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kriikx&layout=compact&theme=github_dark&hide_border=true&langs_count=8" alt="Most used languages"/>
+
+<br/>
+
+<img width="65%" src="https://streak-stats.demolab.com?user=kriikx&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak"/>
+
+</div>
+
+---
+
+## 📚 Currently Exploring
+
+- Full-Stack Development (MERN / MEAN)
+- REST APIs and Backend Architecture
 - Machine Learning and Deep Learning
 - Data Structures and Algorithms
-- Software Engineering and System Design
+- System Design and Software Engineering
 
 ---
 
-## GitHub Statistics
+## 🤝 Connect With Me
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=kriikx&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" alt="GitHub contribution and repository statistics" />
+<a href="https://github.com/kriikx">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kriikx&layout=compact&theme=github_dark&hide_border=true&langs_count=8" alt="Most used programming languages on GitHub" />
+<a href="YOUR_LINKEDIN_URL">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+
+<a href="mailto:YOUR_EMAIL">
+<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+</a>
 
 </div>
 
 ---
 
-## Connect With Me
-
-Interested in technology, collaboration, and building meaningful projects.
-
-- **GitHub:** [github.com/kriikx](https://github.com/kriikx)
-- **LinkedIn:** [Add your LinkedIn profile](YOUR_LINKEDIN_URL)
-- **Email:** [Add your professional email](mailto:YOUR_EMAIL)
-
----
-
 <div align="center">
 
-*Building. Learning. Improving.*
+### "Great software is built through curiosity, consistency, and engineering."
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:30363D,100:0D1117&height=100&section=footer" width="100%" alt="Dark animated footer"/>
 
 </div>
